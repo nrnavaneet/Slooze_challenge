@@ -1,0 +1,8 @@
+pandas
+selenium
+beautifulsoup4
+matplotlib
+seaborn
+rich
+pre-commit
+pytest
